@@ -1,10 +1,10 @@
 # Hi, I'm Olamide (Halix) 👋
 
-Backend-focused Python developer building APIs, automation, and data-collection systems — aspiring toward full-stack development.
+Backend-focused Python developer building APIs, automation, and data-collection systems.(Aspiring toward full-stack development)
 
 ## About me
 
-- I like problems where reliability matters more than novelty — retries, rate limits, concurrency, data integrity.
+- I like problems where reliability matters [retries, rate limits, concurrency, data integrity].
 - Currently deepening my testing, deployment, and database design skills.
 - Open to junior backend developer roles, internships, and collaborations.
 
@@ -18,7 +18,7 @@ Backend-focused Python developer building APIs, automation, and data-collection 
 
 ### LeadFinder — Lead Generation & Outreach Pipeline
 
-A backend system for scraping, filtering, and contacting business leads — built to survive the realities of scraping at scale: blocking, rate limits, and inconsistent data.
+A backend system for scraping, filtering, and contacting business leads. Built to survive the realities of scraping at scale: blocking, rate limits, and inconsistent data.
 
 - Parallelized independent searches with `ThreadPoolExecutor`, using a config-snapshot pattern to keep shared state thread-safe.
 - Abstracted scraping methods (SerpAPI, direct requests, Playwright) behind a common interface, with `tenacity`-based retries and a Playwright fallback for anti-bot defenses — instead of relying on user-agent spoofing.
