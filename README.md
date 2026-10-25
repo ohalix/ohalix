@@ -46,9 +46,8 @@ A backend system for scraping, filtering, and contacting business leads. Built t
 
 ## Connect
 
-- Resume: [Google Docs](https://docs.google.com/document/d/1aT85QzoLBWzHaa13lwd_H9m6Gw7NoUcaivSW6AyM-sA/edit?usp=sharing)
+- Resume: [Docs](https://docs.google.com/document/d/1voiMKvjzb9pMhJx6dfjTWdaqLCvIlhC9bH8ul9jIXXw/edit?usp=sharing)
 - Email: [ola.halix@gmail.com](mailto:ola.halix@gmail.com)
 - Discord: halix
 - X: [@olamidde_](https://x.com/olamidde_)
 
-Open to junior backend roles, internships, and collaboration — reach out through any of the above.
